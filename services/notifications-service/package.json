@@ -1,0 +1,6 @@
+{
+  "name": "notifications-service",
+  "version": "1.0.0",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": { "amqplib": "^0.10.4" }
+}

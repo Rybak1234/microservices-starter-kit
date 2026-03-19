@@ -1,0 +1,6 @@
+{
+  "name": "users-service",
+  "version": "1.0.0",
+  "scripts": { "start": "node src/index.js", "dev": "node --watch src/index.js" },
+  "dependencies": { "express": "^4.21.1", "ioredis": "^5.4.1", "uuid": "^11.0.3" }
+}
